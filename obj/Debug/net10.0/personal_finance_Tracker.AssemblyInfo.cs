@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("personal_finance_Tracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5f913ba6b94f8a5ddcef2b4028c5923ecf627db")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bcfcfa88aefc6924a1143790e12556b4433a7b39")]
 [assembly: System.Reflection.AssemblyProductAttribute("personal_finance_Tracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("personal_finance_Tracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
